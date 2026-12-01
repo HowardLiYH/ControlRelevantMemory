@@ -189,6 +189,28 @@
   "publication": {
     "destination": "https://github.com/HowardLiYH/ControlRelevantMemory",
     "visibility": "public",
-    "authorization": "Explicit researcher reply"
+    "authorization": "Explicit researcher reply",
+    "verification": {
+      "status": "PUBLISHED_AND_VERIFIED",
+      "repository": "https://github.com/HowardLiYH/ControlRelevantMemory",
+      "visibility": "public",
+      "branch": "main",
+      "results_commit": "1262f368231130ba0a27431645f8cf34bb3b69f8",
+      "verified_by": "GitHub connector fetch_commit returned the exact SHA; get_repo confirmed public visibility",
+      "transport_attempts": [
+        {
+          "command": "git push -u origin HEAD:main",
+          "status": "FAILED_HTTP_400",
+          "remote_confirmed_empty_afterward": true
+        },
+        {
+          "command": "git -c http.postBuffer=524288000 push -u origin HEAD:main",
+          "status": "SUCCESS"
+        }
+      ],
+      "administrative_followup": "Final checklist/decision/manifest update follows the verified results commit; scientific outputs unchanged.",
+      "scientific_state": "STOPPED_FOR_REVIEW",
+      "next_stage_started": false
+    }
   }
 }

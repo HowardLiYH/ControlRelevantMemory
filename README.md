@@ -23,6 +23,8 @@ Authorization hierarchy: the [lifecycle](contracts/00_RESEARCH_LIFECYCLE.md) gov
 
 Resources: cumulative cap **1,800 CPU seconds**, including a **120-second routine-work allowance** and all measured scientific/test/analysis/failure work; a 300-second reserve was included in the prospective gate. One scientific process and one numerical thread, with a shared local lock. No GPU/cloud spending. Exact final charges and memory limits are in [resources.json](results/A2/resources.json). Runtime, complete persistent learner state and scratch memory are separate quantities.
 
+Final charged total: **263.062541 CPU seconds**. Maximum observed process RSS: **104,480,768 bytes**. The complete results commit is [1262f368231130ba0a27431645f8cf34bb3b69f8](https://github.com/HowardLiYH/ControlRelevantMemory/commit/1262f368231130ba0a27431645f8cf34bb3b69f8); subsequent administrative documentation closes the publication record without changing scientific results.
+
 Publication destination explicitly authorized by the researcher: public [HowardLiYH/ControlRelevantMemory](https://github.com/HowardLiYH/ControlRelevantMemory). This isolated repository does not modify or reuse GAUSE or other project results. General utilities may only be reused through the published immutable commit with their tests; no cross-project execution or messaging was performed.
 
 **Stopped:** no A3 candidate, A4 reporting study, alternative algorithm, or Option B fallback has been initiated. Scientific review is the next action.

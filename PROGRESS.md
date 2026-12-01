@@ -11,8 +11,8 @@
 - [x] Data-only versus evaluator geometry diagnostic.
 - [x] Pinned Pendulum development check completed, with local-region limitations retained.
 - [x] Independent reconstruction, raw evidence, figures and critical STOP decision.
-- [ ] Publish complete package, verify exact GitHub commit, stop for review.
+- [x] Publish complete package, verify exact GitHub commit, stop for review.
 
 Candidate training: NOT AUTHORIZED. Reporting runs: 0. Other options: NOT STARTED.
 
-Scientific work is complete. The only outstanding checklist action is publication verification, not another experiment. All literature-access and engineering limitations are recorded in the review package.
+Scientific work and publication are complete. GitHub verified the complete results commit `1262f368231130ba0a27431645f8cf34bb3b69f8` on public `HowardLiYH/ControlRelevantMemory`; a final documentation commit closes this checklist and refreshes the artifact manifest. All literature-access and engineering limitations are recorded. Stopped for scientific review.

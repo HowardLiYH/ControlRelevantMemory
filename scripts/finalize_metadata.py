@@ -59,6 +59,8 @@ decision=dict(project='A',stage='A0-A2',status='COMPLETE',hypothesis_status='NOT
     recommendation='STOP',next_single_hypothesis_and_gate='None authorized. Scientific review only; any distinct application contract needs separate approval.',
     source_and_reproduction_paths=['README.md','REPRODUCE.md','research/','src/crm/','tests/','results/A2/'],
     reporting_runs_executed=0,publication=dict(destination='https://github.com/HowardLiYH/ControlRelevantMemory',visibility='public',authorization='Explicit researcher reply'))
+if (OUT/'publication.json').exists():
+    decision['publication']['verification']=json.loads((OUT/'publication.json').read_text())
 (ROOT/'decision.json').write_text(json.dumps(decision,indent=2)+'\n')
 # Git enumerates only intended publication files, excluding local environments/caches.
 names=subprocess.check_output(['git','ls-files','--cached','--others','--exclude-standard','-z'],cwd=ROOT).decode().split('\0')

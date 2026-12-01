@@ -16,12 +16,12 @@
       "bytes": 663
     },
     "PROGRESS.md": {
-      "sha256": "13e70d244b9cfb5050a743ebc5c78cf99b828e4812899b36d5e6e98506b60ab1",
-      "bytes": 1243
+      "sha256": "04f4554a8056dd2180c7809ff6922088b24984612622bf4abbf42ba8cf9c4c0f",
+      "bytes": 1399
     },
     "README.md": {
-      "sha256": "7a438bd59d8579f95cb43e1d398058474f513573c55c3ac7cdcbcf481c242051",
-      "bytes": 4248
+      "sha256": "0ae05e907f16ae88212959802dd24558dc252af34d9fbe2d226af635acfe7c64",
+      "bytes": 4634
     },
     "REPRODUCE.md": {
       "sha256": "1c59c42e17eba11cafce8d2fe9d1c61cf0b97697387c0f478cfa7e9a14532807",
@@ -48,8 +48,8 @@
       "bytes": 9666
     },
     "decision.json": {
-      "sha256": "166a5949a4ebac4a97226ce8a1636648c2faf9d84d18ad95d019e85ab6027c81",
-      "bytes": 7958
+      "sha256": "afaab8155ccfd93892af1b6397d6fca1124bdf49fb49ff0c9f1977e94be4bed1",
+      "bytes": 8902
     },
     "decision.md": {
       "sha256": "b7978b8f68e9ddb64806d93bb39524cbc8fa14a7985420e7e4dd79c5b8a77d27",
@@ -76,8 +76,8 @@
       "bytes": 2034
     },
     "research/decisions.md": {
-      "sha256": "75e12e76a76d54f2e17d9518a9a0c9c2366079fd2b90d9452effce9f45dab0f7",
-      "bytes": 5647
+      "sha256": "ac84f8dcc7ae7273c9bd0d743f58d7adc2650905c79c5111e11385614e0aefe6",
+      "bytes": 6641
     },
     "research/mathematics.md": {
       "sha256": "35c5c94cd6ac9b43181ba44d039dd1d323baa4bec69b6e6920b5559eca005581",
@@ -403,6 +403,10 @@
       "sha256": "ce81ea8466602064460fd1e8a9286dd818236acbb9715b252a4b7342c1451307",
       "bytes": 904
     },
+    "results/A2/publication.json": {
+      "sha256": "bbe4763b6a9086b3f89c6bc547ab973d15fa77978481b8bda0e917426de80a38",
+      "bytes": 797
+    },
     "results/A2/resource_ledger.jsonl": {
       "sha256": "4e8f96578c389aff15ace708c661e308be25cd85ed6ea3f1438d53e25dd6c1af",
       "bytes": 7655
@@ -452,8 +456,8 @@
       "bytes": 2415
     },
     "scripts/finalize_metadata.py": {
-      "sha256": "b31bbd1195b3c2e6144eba8bb9e7f43de3b12b649147f8fe87c0ad1d90630cb3",
-      "bytes": 7803
+      "sha256": "cb51c664f41656f0104728248753f482fe4b9f738ed83c7f9476d4948b880471",
+      "bytes": 7934
     },
     "scripts/preflight.py": {
       "sha256": "8c592745d1b2483f28f47b0a2eaa08a7646ee01959e008b9a2b848fc1fa2da36",
