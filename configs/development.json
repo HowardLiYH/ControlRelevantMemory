@@ -1,0 +1,16 @@
+{
+  "version":"A2-development-v1", "date":"2026-12-01", "evidence":"exploratory",
+  "n":4,"m":2,"horizon":30,"beta":0.01,"noise_variance":0.01,
+  "suite_seeds":[110101,110102,110103,110104],"related_suites":[110101,110102],
+  "schedule":[0,1,2,0,1,2],"descriptors":[-1,0,1],
+  "segments_per_visit":20,"segment_length":10,"batch_size":10,
+  "checkpoints":[0,10,50,100,200],"heldout_segments":20,
+  "goal_diagonals":[[1,1,1,1],[4,1,1,1],[1,1,4,1]],
+  "training_goals":[0,1],"new_goal":2,"acceptable_excess":0.05,"normalizer_floor":1e-8,
+  "methods":["Reset","Pooled","CtxStats","RLSBank","ModelBank","GainBank","Oracle"],
+  "geometry":{"ranks":[1,4],"radii":[0.0001,0.001,0.01,0.1],"goals":[0,1]},
+  "pendulum":{"version":"1.2.3","seed":110105,"gravities":[8,12],"schedule":[0,1,0,1],"segments":20,"segment_length":10,"horizon":30,"evaluation_resets":20,"angle_bound":0.12,"velocity_bound":0.15,"action_bound":0.5,"local_angle":0.25,"local_velocity":1.0},
+  "cpu_cap":1800,"routine_allowance":120,"verification_reserve":300,
+  "rss_cap_bytes":2147483648,"scratch_cap_bytes":134217728,
+  "confirmation_generated":false,"external_reporting_generated":false
+}

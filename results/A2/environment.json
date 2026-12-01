@@ -1,0 +1,46 @@
+{
+  "python": "3.11.1",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "packages": {
+    "numpy": "2.4.0",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.8",
+    "pytest": "8.4.2",
+    "gymnasium": "1.2.3",
+    "psutil": "7.2.2",
+    "cloudpickle": "3.1.3",
+    "farama-notifications": "0.0.6",
+    "typing-extensions": "4.15.0",
+    "iniconfig": "2.3.1",
+    "packaging": "25.0",
+    "pluggy": "1.7.0",
+    "pygments": "2.19.2"
+  },
+  "numpy_config": "Build Dependencies:\n  blas:\n    detection method: system\n    found: true\n    include directory: unknown\n    lib directory: unknown\n    name: accelerate\n    openblas configuration: unknown\n    pc file directory: unknown\n    version: unknown\n  lapack:\n    detection method: system\n    found: true\n    include directory: unknown\n    lib directory: unknown\n    name: accelerate\n    openblas configuration: unknown\n    pc file directory: unknown\n    version: unknown\nCompilers:\n  c:\n    commands: cc\n    linker: ld64\n    name: clang\n    version: 15.0.0\n  c++:\n    commands: c++\n    linker: ld64\n    name: clang\n    version: 15.0.0\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.2.3\nMachine Information:\n  build:\n    cpu: aarch64\n    endian: little\n    family: aarch64\n    system: darwin\n  host:\n    cpu: aarch64\n    endian: little\n    family: aarch64\n    system: darwin\nPython Information:\n  path: /private/var/folders/sm/xrr7tmqj20s7hrsh1qhfl1d40000gn/T/build-env-owk9ch6k/bin/python\n  version: '3.11'\nSIMD Extensions:\n  baseline:\n  - NEON\n  - NEON_FP16\n  - NEON_VFPV4\n  - ASIMD\n  found:\n  - ASIMDHP\n  - ASIMDDP\n  not found:\n  - ASIMDFHM\n\n",
+  "numerical_threads": 1,
+  "simulator": {
+    "package": "gymnasium",
+    "version": "1.2.3",
+    "source": "gymnasium/envs/classic_control/pendulum.py",
+    "source_sha256": "ff7149cbcd2e1d196bced43f664b1dde0ea3580c8144ed0393bda3dcc0d554b9",
+    "license": "MIT",
+    "license_sha256": "7dacaa9772e856aee6943b32ef663d3634d91d72ec7bbc74d136943673f91e18",
+    "url": "https://github.com/Farama-Foundation/Gymnasium/blob/v1.2.3/gymnasium/envs/classic_control/pendulum.py",
+    "reset_bounds": "symmetric x_init/y_init",
+    "integration": "clip torque; update and clip velocity; update angle",
+    "max_torque": 2.0,
+    "max_speed": 8.0,
+    "dt": 0.05,
+    "observations": "float32 cos(phi),sin(phi),omega",
+    "source_fixture": "PASS"
+  },
+  "config_sha256": "c0f2f90615de45fb14ef31e41e4b87de4d25652b738d6d09d91f44366263fc32",
+  "protocol_sha256": "30f533bde5a66b56142c9d38c238412279b4a1cc038492467342d34aeddbce56",
+  "contracts": {
+    "00_RESEARCH_LIFECYCLE.md": "861f1afd042f71d0cee140a4e6f9664695bb76f079d5d0e64f057b45ab6abd8f",
+    "README_START_HERE.md": "8a1504785ad385f7d7a864b2ae5240af23532492f88ebf98842e54f00d555b1b",
+    "PROMPT_A.md": "677ecd81d106e400a3fbcab2ebe1f75613acc3d2eb653ebd2791e6b5d2765ddf",
+    "01_OPTION_A_IMPLEMENTATION.md": "1467944e26b5d00031355c7fe12ad8b00d457fbcd7dceb0bc89c8a4f8ba7721f"
+  }
+}

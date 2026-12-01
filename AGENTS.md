@@ -1,0 +1,3 @@
+# Research execution boundaries
+
+Read README.md and contracts/PROMPT_A.md. Only A0–A2 development is authorized. No sketch training, altered mechanism, confirmation, or other Option without researcher review. Preserve failures and raw evidence. Never supply learner objects evaluator truth, future schedules, evaluation observations, or oracle directions. Run numerical work through scripts/charged.py with one numerical thread; preserve the cumulative ledger and reserve. Do not modify contracts or previous results to hide changes. Do not touch GAUSE or unrelated workspaces. Public GitHub destination explicitly authorized: HowardLiYH/ControlRelevantMemory.
