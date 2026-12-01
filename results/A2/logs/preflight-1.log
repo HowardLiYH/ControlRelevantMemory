@@ -1,0 +1,15 @@
+{
+  "cpu_charged_before_preflight": 133.876017,
+  "measured_one_suite_seconds": 8.34934,
+  "projected_four_suite_seconds": 33.39736,
+  "projected_external_seconds": 2.704304,
+  "analysis_verification_allowance_seconds": 120,
+  "projected_remaining_seconds": 156.101664,
+  "conservative_bound_seconds": 746.079345,
+  "cap_seconds": 1800,
+  "passed": true,
+  "formula": "charged + 2*projected_remaining + 300",
+  "profile_peak_rss_bytes": 96698368,
+  "profile_traced_peak_bytes": 13194587,
+  "reporting_runs": 0
+}

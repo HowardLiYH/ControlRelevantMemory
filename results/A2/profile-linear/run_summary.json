@@ -1,0 +1,53 @@
+{
+  "suites": [
+    110101
+  ],
+  "rows": 630,
+  "prequential_rows": 720,
+  "geometry_records": 3,
+  "inner_cpu_seconds": 8.274203,
+  "method_cpu_seconds": {
+    "Reset": 0.2671570000000063,
+    "Pooled": 0.2668889999999955,
+    "CtxStats": 0.2742450000000005,
+    "RLSBank": 0.272011000000008,
+    "ModelBank": 0.26934599999999875,
+    "GainBank": 0.17064199999999552,
+    "Oracle": 0.00037599999999393674
+  },
+  "traced_peak_bytes": 13194587,
+  "tape_hashes": [
+    {
+      "seed": 110101,
+      "visit": 0,
+      "sha256": "b463fbfc848127f435324451919b6378eab0f98a206cf88bfb8e735ae370ceea"
+    },
+    {
+      "seed": 110101,
+      "visit": 1,
+      "sha256": "c2a1c0994e0c519f59f7949a3ca572f3eadccc389e6a81163c92d73b99b0e34f"
+    },
+    {
+      "seed": 110101,
+      "visit": 2,
+      "sha256": "dbf9b7b7ac0e51902082f272a9fe941b2aaa5609a2ec87e91bf91f9b8724151b"
+    },
+    {
+      "seed": 110101,
+      "visit": 3,
+      "sha256": "428fe8fc8f7610c3954d457f8eea4a607a481a9ffa200bdac127f408347916e7"
+    },
+    {
+      "seed": 110101,
+      "visit": 4,
+      "sha256": "9d01dc1d7f6d2c726617dc3e524640d88c2ef1dfb8b0ca0053d4e9b821d9a87d"
+    },
+    {
+      "seed": 110101,
+      "visit": 5,
+      "sha256": "9cb8ec2e53c254f5ace888aafd2f3ea93b0d2d24503307b3e33ea23c58b26b20"
+    }
+  ],
+  "evidence": "exploratory development; no confidence intervals",
+  "reporting_runs": 0
+}

@@ -1,0 +1,18 @@
+{
+  "purpose": "Deterministic resource instrumentation; not independent replication",
+  "scope": "Explicit np.linalg calls; implicit BLAS/LAPACK internals are not counted separately",
+  "linear": {
+    "calls": {
+      "eigh:(24, 24)": 36,
+      "eigvalsh:(2, 2)": 7752,
+      "eigvalsh:(6, 6)": 12,
+      "solve:(12, 12)": 1080,
+      "solve:(2, 2)": 267120,
+      "solve:(6, 6)": 5268,
+      "svd:(1, 1)": 12,
+      "svd:(4, 4)": 24,
+      "svd:(4, 8)": 12
+    },
+    "raw_rows_identical": 2520
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "seed": 110101,
+    "regime": 0,
+    "related": true,
+    "operator_norm_A": 0.7997133480854238,
+    "controllability_min_singular": 0.09703185191297353
+  },
+  {
+    "seed": 110101,
+    "regime": 1,
+    "related": true,
+    "operator_norm_A": 0.75,
+    "controllability_min_singular": 0.13115246515959791
+  },
+  {
+    "seed": 110101,
+    "regime": 2,
+    "related": true,
+    "operator_norm_A": 0.7073206173427847,
+    "controllability_min_singular": 0.15395557744324243
+  }
+]

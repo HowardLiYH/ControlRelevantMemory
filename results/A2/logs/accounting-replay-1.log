@@ -1,0 +1,46 @@
+completed development suite 110101
+completed development suite 110102
+completed development suite 110103
+completed development suite 110104
+{
+  "suites": [
+    110101,
+    110102,
+    110103,
+    110104
+  ],
+  "rows": 2520,
+  "prequential_rows": 2880,
+  "geometry_records": 12,
+  "inner_cpu_seconds": 36.224381,
+  "method_cpu_seconds": {
+    "Reset": 1.2035490000000664,
+    "Pooled": 1.1983230000000091,
+    "CtxStats": 1.216903000000059,
+    "RLSBank": 1.1957640000000396,
+    "ModelBank": 1.2007580000000218,
+    "GainBank": 0.7650209999999831,
+    "Oracle": 0.0021320000000386585
+  },
+  "traced_peak_bytes": 36906646,
+  "evidence": "exploratory development; no confidence intervals",
+  "reporting_runs": 0
+}
+Traceback (most recent call last):
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/ControlRelevantMemory/scripts/count_operations.py", line 30, in <module>
+    runpy.run_module(module,run_name='__main__')
+  File "<frozen runpy>", line 229, in run_module
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/ControlRelevantMemory/src/crm/pendulum.py", line 148, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/ControlRelevantMemory/src/crm/pendulum.py", line 137, in main
+    gram_eigenvalues=np.linalg.eigvalsh(st.gram()-st.beta*np.eye(st.p)).tolist(),**inventory(learner)))
+                                                                                   ^^^^^^^^^^^^^^^^^^
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/ControlRelevantMemory/src/crm/identification.py", line 127, in inventory
+    return dict(serialized_bytes=len(learner.snapshot()),numeric_bytes=numeric,python_heap_bytes=heap)
+                                     ^^^^^^^^^^^^^^^^^^
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/ControlRelevantMemory/src/crm/pendulum.py", line 46, in snapshot
+    def snapshot(self): return pickle.dumps(self,protocol=5)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_pickle.PicklingError: Can't pickle <class '__main__.PendulumLearner'>: attribute lookup PendulumLearner on __main__ failed

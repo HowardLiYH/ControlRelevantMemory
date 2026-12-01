@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "evidence": "external development engineering check",
+  "rows": 360,
+  "training_transitions": 800,
+  "inner_cpu_seconds": 2.602436,
+  "traced_peak_bytes": 7950722,
+  "reporting_runs": 0,
+  "reference": "true local linearization, NOT nonlinear optimal control"
+}
+{
+  "purpose": "Deterministic resource instrumentation; not independent replication",
+  "scope": "Explicit np.linalg calls; implicit BLAS/LAPACK internals are not counted separately",
+  "pendulum": {
+    "calls": {
+      "eigvalsh:(1, 1)": 360,
+      "eigvalsh:(2, 2)": 4,
+      "eigvalsh:(3, 3)": 4,
+      "solve:(1, 1)": 10800,
+      "solve:(2, 2)": 10,
+      "solve:(3, 3)": 10
+    },
+    "rows": 360,
+    "different_fields": {}
+  }
+}

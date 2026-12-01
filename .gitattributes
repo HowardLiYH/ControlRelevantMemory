@@ -1,0 +1,4 @@
+# Preserve original evidence bytes and CSV's standard CRLF record endings.
+*.csv -text whitespace=cr-at-eol
+*.npz binary
+*.png binary

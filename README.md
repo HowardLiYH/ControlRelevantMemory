@@ -1,13 +1,28 @@
 # Control-Relevant Memory — A0–A2 feasibility
 
-Status: IN PROGRESS, development only. Research date: 2026-12-01 (America/New_York).
+**COMPLETE — STOP for scientific review.** Research date: 2026-12-01. Development evidence only; no candidate method or reporting runs.
 
-Question: does control-sensitive historical retention address a real bottleneck beyond exact statistics or compact model/controller banks in labeled recurring dynamics?
+The proposed question does not survive its initial feasibility gate in this contract. A compact model bank preserves acquired control on every tested return and goal, with a worst normalized cost gap of **0.001646 (0.1646%)**, below the fixed **0.05 (5%)** target. Its complete serialized learner state is **1,805 bytes**. No natural deployment memory constraint was supplied. A dense rank-one historical record already exceeds the numeric size of the complete small dynamics snapshot.
 
-Only the initial scope in [PROMPT_A](contracts/PROMPT_A.md) is authorized. The [lifecycle](contracts/00_RESEARCH_LIFECYCLE.md) governs methodology, [portfolio README](contracts/README_START_HERE.md) coordinates resources, and [implementation specification](contracts/01_OPTION_A_IMPLEMENTATION.md) supplies the roadmap. Future roadmap stages are not execution authorization.
+Start with the [scientific decision](decision.md), [full baseline findings and limitations](research/baseline_feasibility.md), and [reproduction/evidence map](REPRODUCE.md). The [machine-readable review memo](decision.json) follows the shared cross-project schema. Positive, negative, mixed and unsupported outcomes are all retained.
 
-Budget: cumulative 1,800 CPU seconds including a 120-second routine-work allowance; 300 seconds reserved for verification/report. One scientific process and one numerical thread, serialized through a shared local lock. No GPU/cloud. No confirmation or external-reporting seeds.
+| Deliverable | Location |
+|---|---|
+| Question and falsifiers | [research/question.md](research/question.md) |
+| Primary-literature matrix and search record | [research/prior_art.md](research/prior_art.md), [research/search_log.md](research/search_log.md) |
+| Classical derivations and open proof obligations | [research/mathematics.md](research/mathematics.md) |
+| Prospective experiment contract | [configs/development.json](configs/development.json), [protocols/A2_development.md](protocols/A2_development.md) |
+| Implementations and verification | [src/crm](src/crm), [tests](tests), [independent reconstruction](results/A2/verification.json) |
+| Complete linear and simulator evidence | [linear](results/A2/linear), [Pendulum](results/A2/pendulum), [figures](results/A2/figures) |
+| Resource and provenance records | [ledger](results/A2/resource_ledger.jsonl), [resources](results/A2/resources.json), [manifest](results/A2/manifest.json) |
+| Coordination records | [progress](PROGRESS.md), [decisions](research/decisions.md), [claim boundaries](research/claim_matrix.md) |
 
-Publication: researcher explicitly selected public `HowardLiYH/ControlRelevantMemory`. Existing GAUSE and other projects remain untouched. Sources supplied by the researcher are preserved verbatim under `contracts/` with normalized filenames.
+The geometry diagnostic is mixed: useful leading directions coexist with unstable larger subspaces and nonzero true acquired-anchor gradients. The Gymnasium 1.2.3 near-upright Pendulum development check ran successfully and favors simple physical/local estimators; it is not nonlinear optimality or safety validation. There are four independent linear suites, 2,520 checkpoint rows (120 explicitly unsupported), 2,880 pre-update prediction records, and 360 physical rollouts. All 18 final tests pass. Failed attempts and same-seed accounting replays are preserved and charged, not counted as new scientific units.
 
-Live records: [progress](PROGRESS.md), [decisions](research/decisions.md), [resource ledger](results/A2/resource_ledger.jsonl). Final decision and reproduction instructions will be added after verification. Stop at scientific review; no automatic A3 or alternative project.
+Authorization hierarchy: the [lifecycle](contracts/00_RESEARCH_LIFECYCLE.md) governs methodology, the [portfolio README](contracts/README_START_HERE.md) coordinates resources, the [implementation document](contracts/01_OPTION_A_IMPLEMENTATION.md) supplies the roadmap, and [PROMPT_A](contracts/PROMPT_A.md) authorizes only A0–A2. The four supplied files are preserved verbatim under normalized filenames. The original roadmap PDF was not supplied. Future roadmap stages are not execution authorization.
+
+Resources: cumulative cap **1,800 CPU seconds**, including a **120-second routine-work allowance** and all measured scientific/test/analysis/failure work; a 300-second reserve was included in the prospective gate. One scientific process and one numerical thread, with a shared local lock. No GPU/cloud spending. Exact final charges and memory limits are in [resources.json](results/A2/resources.json). Runtime, complete persistent learner state and scratch memory are separate quantities.
+
+Publication destination explicitly authorized by the researcher: public [HowardLiYH/ControlRelevantMemory](https://github.com/HowardLiYH/ControlRelevantMemory). This isolated repository does not modify or reuse GAUSE or other project results. General utilities may only be reused through the published immutable commit with their tests; no cross-project execution or messaging was performed.
+
+**Stopped:** no A3 candidate, A4 reporting study, alternative algorithm, or Option B fallback has been initiated. Scientific review is the next action.

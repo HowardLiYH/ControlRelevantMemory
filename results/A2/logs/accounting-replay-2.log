@@ -1,0 +1,43 @@
+completed development suite 110101
+completed development suite 110102
+completed development suite 110103
+completed development suite 110104
+{
+  "suites": [
+    110101,
+    110102,
+    110103,
+    110104
+  ],
+  "rows": 2520,
+  "prequential_rows": 2880,
+  "geometry_records": 12,
+  "inner_cpu_seconds": 34.299071,
+  "method_cpu_seconds": {
+    "Reset": 1.1462890000000883,
+    "Pooled": 1.130528000000048,
+    "CtxStats": 1.154198000000001,
+    "RLSBank": 1.1320229999999398,
+    "ModelBank": 1.1330279999999888,
+    "GainBank": 0.7261350000000206,
+    "Oracle": 0.0017569999999906827
+  },
+  "traced_peak_bytes": 36905817,
+  "evidence": "exploratory development; no confidence intervals",
+  "reporting_runs": 0
+}
+{
+  "status": "COMPLETE",
+  "evidence": "external development engineering check",
+  "rows": 360,
+  "training_transitions": 800,
+  "inner_cpu_seconds": 2.5307930000000027,
+  "traced_peak_bytes": 6447051,
+  "reporting_runs": 0,
+  "reference": "true local linearization, NOT nonlinear optimal control"
+}
+Traceback (most recent call last):
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/ControlRelevantMemory/scripts/count_operations.py", line 33, in <module>
+    assert original==replay, 'instrumentation changed results'
+           ^^^^^^^^^^^^^^^^
+AssertionError: instrumentation changed results

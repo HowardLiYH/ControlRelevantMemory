@@ -1,0 +1,182 @@
+[
+  {
+    "visit": 0,
+    "regime": 0,
+    "method": "LocalLS",
+    "coefficients": [
+      [
+        1.0299377082055035,
+        0.049933910623455244,
+        0.0075072192698682596
+      ],
+      [
+        0.5987547158507628,
+        0.9986779814977668,
+        0.1501443647877764
+      ]
+    ],
+    "count": 200,
+    "gram_eigenvalues": [
+      0.3595007679516793,
+      14.390767871760819,
+      25.5766462082475
+    ],
+    "serialized_bytes": 432,
+    "numeric_bytes": 96,
+    "python_heap_bytes": 1941
+  },
+  {
+    "visit": 0,
+    "regime": 0,
+    "method": "Physics",
+    "coefficients": [
+      [
+        0.5999999844347893,
+        0.15000000087144
+      ]
+    ],
+    "count": 200,
+    "gram_eigenvalues": [
+      2.857503643289814,
+      15.222791380417299
+    ],
+    "serialized_bytes": 376,
+    "numeric_bytes": 40,
+    "python_heap_bytes": 1877
+  },
+  {
+    "visit": 1,
+    "regime": 1,
+    "method": "LocalLS",
+    "coefficients": [
+      [
+        1.0453731559252526,
+        0.049650752177383274,
+        0.007485908048764211
+      ],
+      [
+        0.9074636129035893,
+        0.9930148816855963,
+        0.14971815614066003
+      ]
+    ],
+    "count": 200,
+    "gram_eigenvalues": [
+      0.3284446337110064,
+      17.502941442480548,
+      67.10021071125557
+    ],
+    "serialized_bytes": 620,
+    "numeric_bytes": 192,
+    "python_heap_bytes": 2625
+  },
+  {
+    "visit": 1,
+    "regime": 1,
+    "method": "Physics",
+    "coefficients": [
+      [
+        0.8999999943582954,
+        0.14999999724943022
+      ]
+    ],
+    "count": 200,
+    "gram_eigenvalues": [
+      5.178631676849373,
+      17.6788447358131
+    ],
+    "serialized_bytes": 508,
+    "numeric_bytes": 80,
+    "python_heap_bytes": 2469
+  },
+  {
+    "visit": 2,
+    "regime": 0,
+    "method": "LocalLS",
+    "coefficients": [
+      [
+        1.0299645764997176,
+        0.049917723299455305,
+        0.007502589497308419
+      ],
+      [
+        0.5992918248926219,
+        0.9983543279413378,
+        0.1500518168320322
+      ]
+    ],
+    "count": 400,
+    "gram_eigenvalues": [
+      0.7718477313716079,
+      33.2844460078262,
+      54.253800742869096
+    ],
+    "serialized_bytes": 621,
+    "numeric_bytes": 192,
+    "python_heap_bytes": 2637
+  },
+  {
+    "visit": 2,
+    "regime": 0,
+    "method": "Physics",
+    "coefficients": [
+      [
+        0.5999999895671085,
+        0.14999999812767342
+      ]
+    ],
+    "count": 400,
+    "gram_eigenvalues": [
+      6.287286164354626,
+      33.35937010949406
+    ],
+    "serialized_bytes": 509,
+    "numeric_bytes": 80,
+    "python_heap_bytes": 2497
+  },
+  {
+    "visit": 3,
+    "regime": 1,
+    "method": "LocalLS",
+    "coefficients": [
+      [
+        1.0453480096412333,
+        0.0496623767862715,
+        0.007485003273448505
+      ],
+      [
+        0.9069604920852975,
+        0.9932474460063948,
+        0.14970005779011622
+      ]
+    ],
+    "count": 400,
+    "gram_eigenvalues": [
+      0.5735375039306302,
+      33.08002476250698,
+      134.84396920295416
+    ],
+    "serialized_bytes": 622,
+    "numeric_bytes": 192,
+    "python_heap_bytes": 2637
+  },
+  {
+    "visit": 3,
+    "regime": 1,
+    "method": "Physics",
+    "coefficients": [
+      [
+        0.9000000007850562,
+        0.15000000572868852
+      ]
+    ],
+    "count": 400,
+    "gram_eigenvalues": [
+      10.010462809696882,
+      33.086056515416956
+    ],
+    "serialized_bytes": 510,
+    "numeric_bytes": 80,
+    "python_heap_bytes": 2497
+  }
+]

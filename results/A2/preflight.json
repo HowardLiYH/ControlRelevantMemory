@@ -1,0 +1,28 @@
+{
+  "cpu_charged_before_preflight": 133.876017,
+  "measured_one_suite_seconds": 8.34934,
+  "projected_four_suite_seconds": 33.39736,
+  "projected_external_seconds": 2.704304,
+  "analysis_verification_allowance_seconds": 120,
+  "projected_remaining_seconds": 156.101664,
+  "conservative_bound_seconds": 746.079345,
+  "cap_seconds": 1800,
+  "passed": true,
+  "formula": "charged + 2*projected_remaining + 300",
+  "profile_peak_rss_bytes": 96698368,
+  "profile_traced_peak_bytes": 13194587,
+  "files": {
+    "src/crm/__init__.py": "5d4777bbe4a642f86fab3d130952476b1a8b713c6ae505db70772f7ede1187b7",
+    "src/crm/diagnostics.py": "1e38c6bc46e0b57af4ef1745e44fb2916536755d41bebad9625f2aaaa1dc492f",
+    "src/crm/identification.py": "14f91e1e27ba56dcf67b13c8113d8ad5457e074a3d1d6ae75b6dea19cdcf2f86",
+    "src/crm/lqr.py": "5e3ed3681bf9056328d0b8de5d17d7c99a3e29057710e58b563e26ee9b8c5371",
+    "src/crm/pendulum.py": "a0a44f7a0b19bb433cdfdf3ed66d407e34d8a6a9057a70f0d06412d5fa311a79",
+    "src/crm/runner.py": "7ce760f404893afd5d8dc1075c1bd5e6a3a147b675dc42658facbd3a95cb9008",
+    "src/crm/systems.py": "800c08a522309d54fe5fdbd88e24504c46b06ca579f1b2b7a8ebd000241b6e6c",
+    "configs/development.json": "c0f2f90615de45fb14ef31e41e4b87de4d25652b738d6d09d91f44366263fc32",
+    "protocols/A2_development.md": "30f533bde5a66b56142c9d38c238412279b4a1cc038492467342d34aeddbce56",
+    "tests/test_contract.py": "715b2e44bb992e21045b4f95996dbb970e2dbb53e97549847578bce535c94481",
+    "tests/test_numerics.py": "4b2007d1d1b55772384d3d2cc82dfad5f27db2b1f3be587823d0dd9bb2a34a5f"
+  },
+  "reporting_runs": 0
+}

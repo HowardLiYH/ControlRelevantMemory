@@ -1,0 +1,194 @@
+{
+  "project": "A",
+  "stage": "A0-A2",
+  "status": "COMPLETE",
+  "hypothesis_status": "NOT_SUPPORTED",
+  "current_question": "Does control-sensitive historical retention address a real gap beyond compact classical banks under a justified memory constraint?",
+  "closest_prior_art": [
+    {
+      "source": "https://proceedings.mlr.press/v139/wagenmaker21a.html",
+      "exact_overlap": "Task Hessian and task-weighted information geometry",
+      "remaining_gap": "Retention rather than exploration, under exact byte accounting"
+    },
+    {
+      "source": "https://proceedings.mlr.press/v267/liu25p.html",
+      "exact_overlap": "Online quadratic fitting and retained sufficient statistics",
+      "remaining_gap": "Labeled recurring dynamics and actual control costs"
+    },
+    {
+      "source": "https://arxiv.org/html/2507.21479v1",
+      "exact_overlap": "Capacity-constrained retention for quadratic prediction",
+      "remaining_gap": "Unknown plants, exact bytes and downstream control"
+    }
+  ],
+  "mathematics": {
+    "established": "Classical ridge/RLS, LQR, performance difference and local task curvature",
+    "verified_derivations": "research/mathematics.md; 18 final tests",
+    "open_proof_obligation": "Finite-data geometry, imperfect-anchor terms, cumulative drift, higher-order remainder, goal family and byte feasibility"
+  },
+  "strongest_baseline": {
+    "method": "ModelBank",
+    "mean_J": 9.482779909544192,
+    "mean_J_star": 9.478818514031207,
+    "mean_normalized_gap": 0.00040221605847485874,
+    "worst_normalized_gap": 0.0016460121209555332,
+    "target": 0.05,
+    "all_return_goals_passed": 36,
+    "serialized_bytes": 1805,
+    "numeric_bytes": 1224,
+    "limitations": "Development only; known IDs, stationary regimes; snapshot is not exact cumulative information on later updates"
+  },
+  "nontrivial_problem_exists": "NO",
+  "nontrivial_problem_scope": "Within supplied small linear contract; other deployments remain uncertain",
+  "candidate_needed": "NO",
+  "external_development_check": {
+    "status": "COMPLETE",
+    "source_and_version": "Gymnasium 1.2.3 Pendulum-v1",
+    "finding_or_blocker": "Simple local/physical estimators closely match true local-linear reference; not a nonlinear optimum; 68/800 training steps outside declared local region"
+  },
+  "verification": {
+    "passed": "18 tests; independent reconstruction of 2400 supported cost rows, 2880 pre-update records and 360 physical costs; operation replay",
+    "failures": [
+      {
+        "event": "dependencies",
+        "attempt": 1,
+        "log": "results/A2/logs/dependencies-1.log"
+      },
+      {
+        "event": "fixtures",
+        "attempt": 1,
+        "log": "results/A2/logs/fixtures-1.log"
+      },
+      {
+        "event": "accounting-replay",
+        "attempt": 1,
+        "log": "results/A2/logs/accounting-replay-1.log"
+      },
+      {
+        "event": "accounting-replay",
+        "attempt": 2,
+        "log": "results/A2/logs/accounting-replay-2.log"
+      }
+    ],
+    "artifacts": [
+      "results/A2/verification.json",
+      "results/A2/logs",
+      "results/A2/integrity.json"
+    ]
+  },
+  "resources": {
+    "cpu_charged_seconds": 263.06254099999995,
+    "cap_seconds": 1800,
+    "routine_allowance_seconds": 120,
+    "measured_seconds": 143.06254099999995,
+    "remaining_seconds": 1536.937459,
+    "measured_wall_seconds": 165.2399944169738,
+    "peak_rss_bytes": 104480768,
+    "rss_cap_bytes": 2147483648,
+    "primary_linear_traced_peak_bytes": 36934016,
+    "primary_pendulum_traced_peak_bytes": 7952593,
+    "scratch_cap_bytes": 134217728,
+    "scientific_processes": 1,
+    "numerical_threads": 1,
+    "gpu_cloud_spend": 0,
+    "ledger_events": 20,
+    "failed_process_attempts": [
+      {
+        "event": "dependencies",
+        "attempt": 1,
+        "log": "results/A2/logs/dependencies-1.log"
+      },
+      {
+        "event": "fixtures",
+        "attempt": 1,
+        "log": "results/A2/logs/fixtures-1.log"
+      },
+      {
+        "event": "accounting-replay",
+        "attempt": 1,
+        "log": "results/A2/logs/accounting-replay-1.log"
+      },
+      {
+        "event": "accounting-replay",
+        "attempt": 2,
+        "log": "results/A2/logs/accounting-replay-2.log"
+      }
+    ],
+    "explicit_solver_operations_per_full_program": {
+      "linear": {
+        "calls": {
+          "eigh:(24, 24)": 36,
+          "eigvalsh:(2, 2)": 7752,
+          "eigvalsh:(6, 6)": 12,
+          "solve:(12, 12)": 1080,
+          "solve:(2, 2)": 267120,
+          "solve:(6, 6)": 5268,
+          "svd:(1, 1)": 12,
+          "svd:(4, 4)": 24,
+          "svd:(4, 8)": 12
+        },
+        "raw_rows_identical": 2520
+      },
+      "pendulum": {
+        "calls": {
+          "eigvalsh:(1, 1)": 360,
+          "eigvalsh:(2, 2)": 4,
+          "eigvalsh:(3, 3)": 4,
+          "solve:(1, 1)": 10800,
+          "solve:(2, 2)": 10,
+          "solve:(3, 3)": 10
+        },
+        "rows": 360,
+        "different_fields": {}
+      }
+    },
+    "linear_unique_identification_transitions": 4800,
+    "linear_heldout_transitions": 2400,
+    "linear_checkpoint_rows": 2520,
+    "linear_supported_cost_rows": 2400,
+    "linear_preupdate_records": 2880,
+    "physical_unique_identification_transitions": 800,
+    "physical_primary_rollouts": 360,
+    "physical_primary_steps": 10800,
+    "four_independent_linear_suites": 4,
+    "reporting_runs": 0,
+    "timing_limitations": [
+      "CPU includes all measured subprocess user/system and observer CPU plus routine allowance; wall excludes interactive/source-reading wait time.",
+      "ru_maxrss is measured at process exit, not a continuously enforced RSS hard limit. CPU has a per-child hard limit; calls are serialized.",
+      "tracemalloc covers managed/NumPy allocations in the primary programs, including evaluator artifacts; it does not certify every native-library workspace. Process RSS independently remains below the scratch cap.",
+      "Per-method CPU in linear/run_summary.json times start, pre-update predict/update and gain queries only; it excludes end/checkpoint inventory/evaluator prediction and is not a complete method runtime.",
+      "Operation counts replay identical frozen programs; explicit NumPy entry calls are counted, not hidden LAPACK/BLAS internals. They apply to the primary scientific programs and same-program replays, not all tests/analysis/dependency commands.",
+      "Profiles and accounting replays consume CPU but provide no independent scientific units. Failed partial replay counts are incomplete; their entire CPU is charged.",
+      "Complete linear serialized/numeric bytes and physical estimator-only bytes have different boundaries; see baseline_feasibility.md.",
+      "No global visibility into unrelated external processes; sandbox denied ps. This project launches one worker and serializes through the shared lock."
+    ]
+  },
+  "claims_supported": [
+    "Classical banks meet every fixed development target without retention loss",
+    "Task anisotropy exists; estimated geometry evidence is mixed",
+    "Dense rank-one per-regime record is larger than small model snapshot",
+    "Pinned simulator development route works"
+  ],
+  "claims_not_supported": [
+    "A new memory algorithm is needed in this contract",
+    "Novel finite-data retention theorem",
+    "Candidate control or compression superiority",
+    "Confirmatory effect, safety, nonlinear optimality or real-world generalization"
+  ],
+  "recommendation": "STOP",
+  "next_single_hypothesis_and_gate": "None authorized. Scientific review only; any distinct application contract needs separate approval.",
+  "source_and_reproduction_paths": [
+    "README.md",
+    "REPRODUCE.md",
+    "research/",
+    "src/crm/",
+    "tests/",
+    "results/A2/"
+  ],
+  "reporting_runs_executed": 0,
+  "publication": {
+    "destination": "https://github.com/HowardLiYH/ControlRelevantMemory",
+    "visibility": "public",
+    "authorization": "Explicit researcher reply"
+  }
+}

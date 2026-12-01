@@ -1,0 +1,22 @@
+completed development suite 110101
+{
+  "suites": [
+    110101
+  ],
+  "rows": 630,
+  "prequential_rows": 720,
+  "geometry_records": 3,
+  "inner_cpu_seconds": 8.274203,
+  "method_cpu_seconds": {
+    "Reset": 0.2671570000000063,
+    "Pooled": 0.2668889999999955,
+    "CtxStats": 0.2742450000000005,
+    "RLSBank": 0.272011000000008,
+    "ModelBank": 0.26934599999999875,
+    "GainBank": 0.17064199999999552,
+    "Oracle": 0.00037599999999393674
+  },
+  "traced_peak_bytes": 13194587,
+  "evidence": "exploratory development; no confidence intervals",
+  "reporting_runs": 0
+}

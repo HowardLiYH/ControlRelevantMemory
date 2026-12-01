@@ -1,0 +1,16 @@
+{
+  "package": "gymnasium",
+  "version": "1.2.3",
+  "source": "gymnasium/envs/classic_control/pendulum.py",
+  "source_sha256": "ff7149cbcd2e1d196bced43f664b1dde0ea3580c8144ed0393bda3dcc0d554b9",
+  "license": "MIT",
+  "license_sha256": "7dacaa9772e856aee6943b32ef663d3634d91d72ec7bbc74d136943673f91e18",
+  "url": "https://github.com/Farama-Foundation/Gymnasium/blob/v1.2.3/gymnasium/envs/classic_control/pendulum.py",
+  "reset_bounds": "symmetric x_init/y_init",
+  "integration": "clip torque; update and clip velocity; update angle",
+  "max_torque": 2.0,
+  "max_speed": 8.0,
+  "dt": 0.05,
+  "observations": "float32 cos(phi),sin(phi),omega",
+  "source_fixture": "PASS"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "evidence": "external development engineering check",
+  "rows": 360,
+  "training_transitions": 800,
+  "inner_cpu_seconds": 2.457995,
+  "traced_peak_bytes": 7952593,
+  "reporting_runs": 0,
+  "reference": "true local linearization, NOT nonlinear optimal control"
+}

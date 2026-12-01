@@ -1,0 +1,362 @@
+Matplotlib is building the font cache; this may take a moment.
+{
+  "linear": {
+    "Reset": {
+      "goals": [
+        0,
+        1,
+        2
+      ],
+      "return_rows": 36,
+      "mean_J": 10.21127904613865,
+      "mean_J_star": 9.478818514031207,
+      "return_excess": {
+        "n": 36,
+        "mean": 0.07515676858629113,
+        "minimum": 0.01638024858139198,
+        "maximum": 0.23604094483333218,
+        "sample_sd": 0.05028407740247322
+      },
+      "suite_mean_excess": {
+        "n": 4,
+        "mean": 0.07515676858629111,
+        "minimum": 0.0457625635733345,
+        "maximum": 0.11540285578053111,
+        "sample_sd": 0.032872010726908506
+      },
+      "acquisition_excess": {
+        "n": 36,
+        "mean": 0.00040221605847485874,
+        "minimum": 3.58191804395414e-05,
+        "maximum": 0.0016460121209555332,
+        "sample_sd": 0.0003352479646789339
+      },
+      "return_mse": 1.0642325159417458,
+      "max_return_minus_acquisition_J": 2.57142570680241,
+      "target_failures": 23,
+      "max_serialized_bytes": 1136,
+      "max_numeric_bytes": 648,
+      "max_python_heap_bytes": 3215
+    },
+    "Pooled": {
+      "goals": [
+        0,
+        1,
+        2
+      ],
+      "return_rows": 36,
+      "mean_J": 9.811515375484003,
+      "mean_J_star": 9.478818514031207,
+      "return_excess": {
+        "n": 36,
+        "mean": 0.0339744606015329,
+        "minimum": 2.0586266361018368e-05,
+        "maximum": 0.20802872411793516,
+        "sample_sd": 0.049198510399398626
+      },
+      "suite_mean_excess": {
+        "n": 4,
+        "mean": 0.0339744606015329,
+        "minimum": 0.0003415754353021489,
+        "maximum": 0.0952922703975357,
+        "sample_sd": 0.04469590104098024
+      },
+      "acquisition_excess": {
+        "n": 36,
+        "mean": 0.016408585086998415,
+        "minimum": 0.00011394562806959196,
+        "maximum": 0.09547139503145433,
+        "sample_sd": 0.027293022241392545
+      },
+      "return_mse": 0.3689567748153805,
+      "max_return_minus_acquisition_J": 1.2299301318217228,
+      "target_failures": 9,
+      "max_serialized_bytes": 1138,
+      "max_numeric_bytes": 648,
+      "max_python_heap_bytes": 3216
+    },
+    "CtxStats": {
+      "goals": [
+        0,
+        1,
+        2
+      ],
+      "return_rows": 36,
+      "mean_J": 9.803173496402497,
+      "mean_J_star": 9.478818514031207,
+      "return_excess": {
+        "n": 36,
+        "mean": 0.032448171632411746,
+        "minimum": 1.0594456432073935e-05,
+        "maximum": 0.1825511404655699,
+        "sample_sd": 0.046319625337547264
+      },
+      "suite_mean_excess": {
+        "n": 4,
+        "mean": 0.03244817163241175,
+        "minimum": 0.00015385390584302854,
+        "maximum": 0.08527627769776334,
+        "sample_sd": 0.04078919372981761
+      },
+      "acquisition_excess": {
+        "n": 36,
+        "mean": 0.005357526249907772,
+        "minimum": 3.582061508375937e-05,
+        "maximum": 0.04624858885437706,
+        "sample_sd": 0.01222109992097452
+      },
+      "return_mse": 0.20115882181719116,
+      "max_return_minus_acquisition_J": 1.9869549827153072,
+      "target_failures": 9,
+      "max_serialized_bytes": 1788,
+      "max_numeric_bytes": 1296,
+      "max_python_heap_bytes": 3866
+    },
+    "RLSBank": {
+      "goals": [
+        0,
+        1,
+        2
+      ],
+      "return_rows": 36,
+      "mean_J": 9.482779909544192,
+      "mean_J_star": 9.478818514031207,
+      "return_excess": {
+        "n": 36,
+        "mean": 0.00040221605847485874,
+        "minimum": 3.58191804395414e-05,
+        "maximum": 0.0016460121209555332,
+        "sample_sd": 0.0003352479646789339
+      },
+      "suite_mean_excess": {
+        "n": 4,
+        "mean": 0.00040221605847485864,
+        "minimum": 0.00026036874300297715,
+        "maximum": 0.0005424554974556657,
+        "sample_sd": 0.00011571394062309961
+      },
+      "acquisition_excess": {
+        "n": 36,
+        "mean": 0.00040221605847485874,
+        "minimum": 3.58191804395414e-05,
+        "maximum": 0.0016460121209555332,
+        "sample_sd": 0.0003352479646789339
+      },
+      "return_mse": 0.04102521556423431,
+      "max_return_minus_acquisition_J": 0.0,
+      "target_failures": 0,
+      "max_serialized_bytes": 2049,
+      "max_numeric_bytes": 1368,
+      "max_python_heap_bytes": 5065
+    },
+    "ModelBank": {
+      "goals": [
+        0,
+        1,
+        2
+      ],
+      "return_rows": 36,
+      "mean_J": 9.482779909544192,
+      "mean_J_star": 9.478818514031207,
+      "return_excess": {
+        "n": 36,
+        "mean": 0.00040221605847485874,
+        "minimum": 3.58191804395414e-05,
+        "maximum": 0.0016460121209555332,
+        "sample_sd": 0.0003352479646789339
+      },
+      "suite_mean_excess": {
+        "n": 4,
+        "mean": 0.00040221605847485864,
+        "minimum": 0.00026036874300297715,
+        "maximum": 0.0005424554974556657,
+        "sample_sd": 0.00011571394062309961
+      },
+      "acquisition_excess": {
+        "n": 36,
+        "mean": 0.00040221605847485874,
+        "minimum": 3.58191804395414e-05,
+        "maximum": 0.0016460121209555332,
+        "sample_sd": 0.0003352479646789339
+      },
+      "return_mse": 0.04102521556423431,
+      "max_return_minus_acquisition_J": 0.0,
+      "target_failures": 0,
+      "max_serialized_bytes": 1805,
+      "max_numeric_bytes": 1224,
+      "max_python_heap_bytes": 4255
+    },
+    "GainBank": {
+      "goals": [
+        0,
+        1
+      ],
+      "return_rows": 24,
+      "mean_J": 8.727063815115384,
+      "mean_J_star": 8.723292024160191,
+      "return_excess": {
+        "n": 24,
+        "mean": 0.0004099028602723781,
+        "minimum": 3.58191804395414e-05,
+        "maximum": 0.0016460121209555332,
+        "sample_sd": 0.0003703357275835501
+      },
+      "suite_mean_excess": {
+        "n": 4,
+        "mean": 0.00040990286027237815,
+        "minimum": 0.00021122436002368717,
+        "maximum": 0.0005589739138386811,
+        "sample_sd": 0.00014595579331322834
+      },
+      "acquisition_excess": {
+        "n": 24,
+        "mean": 0.0004099028602723781,
+        "minimum": 3.58191804395414e-05,
+        "maximum": 0.0016460121209555332,
+        "sample_sd": 0.0003703357275835501
+      },
+      "return_mse": 1.0642325159417458,
+      "max_return_minus_acquisition_J": 0.0,
+      "target_failures": 0,
+      "max_serialized_bytes": 12847,
+      "max_numeric_bytes": 12168,
+      "max_python_heap_bytes": 15846
+    },
+    "Oracle": {
+      "goals": [
+        0,
+        1,
+        2
+      ],
+      "return_rows": 36,
+      "mean_J": 9.478818514031207,
+      "mean_J_star": 9.478818514031207,
+      "return_excess": {
+        "n": 36,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "sample_sd": 0.0
+      },
+      "suite_mean_excess": {
+        "n": 4,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "sample_sd": 0.0
+      },
+      "acquisition_excess": {
+        "n": 36,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "sample_sd": 0.0
+      },
+      "return_mse": 0.03986510712615151,
+      "max_return_minus_acquisition_J": 0.0,
+      "target_failures": 0,
+      "max_serialized_bytes": 0,
+      "max_numeric_bytes": 0,
+      "max_python_heap_bytes": 0
+    }
+  },
+  "geometry": {
+    "records": 12,
+    "relative_operator_error": {
+      "n": 12,
+      "mean": 0.06159206237823867,
+      "minimum": 0.017422236826731184,
+      "maximum": 0.10830681102488149,
+      "sample_sd": 0.02886984242140192
+    },
+    "rank1_angle_degrees": {
+      "n": 12,
+      "mean": 4.3111694644146334,
+      "minimum": 1.2208409339212112,
+      "maximum": 11.752673220882826,
+      "sample_sd": 3.3409332435967642
+    },
+    "rank4_max_angle_degrees": {
+      "n": 12,
+      "mean": 11.198899653247322,
+      "minimum": 1.1978922686565796,
+      "maximum": 88.49341539962506,
+      "sample_sd": 24.445712859065832
+    },
+    "rank4_tail_fraction": {
+      "n": 12,
+      "mean": 0.2888782668527703,
+      "minimum": 0.1845235148626577,
+      "maximum": 0.3524198981956482,
+      "sample_sd": 0.04575893184293149
+    },
+    "gradient_norm": {
+      "n": 12,
+      "mean": 0.19390518057163342,
+      "minimum": 0.06804670953829661,
+      "maximum": 0.4333416164196235,
+      "sample_sd": 0.11886862488887182
+    },
+    "negative_anchor_deltas": 87,
+    "perturbations": 192,
+    "optimum_relative_quadratic_error_radius_1e4": {
+      "n": 48,
+      "mean": 0.00033796433072577164,
+      "minimum": 1.9064122547263196e-06,
+      "maximum": 0.004481246513880599,
+      "sample_sd": 0.0008321491708987989
+    }
+  },
+  "pendulum": {
+    "LocalLS": {
+      "return_cost": {
+        "n": 40,
+        "mean": 0.0390842153365845,
+        "minimum": 0.0005911924933116649,
+        "maximum": 0.10303077305737603,
+        "sample_sd": 0.03257088928115117
+      },
+      "mean_effort": 2.2803098907075996,
+      "outside_steps": 0,
+      "saturation_steps": 10,
+      "max_serialized_bytes": 622,
+      "max_numeric_bytes": 192
+    },
+    "Physics": {
+      "return_cost": {
+        "n": 40,
+        "mean": 0.03908212327468734,
+        "minimum": 0.0005911708004937616,
+        "maximum": 0.10303069307364839,
+        "sample_sd": 0.032568943758518286
+      },
+      "mean_effort": 2.2723778752728783,
+      "outside_steps": 0,
+      "saturation_steps": 10,
+      "max_serialized_bytes": 510,
+      "max_numeric_bytes": 80
+    },
+    "OracleLocalLinear": {
+      "return_cost": {
+        "n": 40,
+        "mean": 0.039082123274637406,
+        "minimum": 0.0005911708004936689,
+        "maximum": 0.10303069307382166,
+        "sample_sd": 0.03256894375845433
+      },
+      "mean_effort": 2.2723778729200736,
+      "outside_steps": 0,
+      "saturation_steps": 10,
+      "max_serialized_bytes": 0,
+      "max_numeric_bytes": 0
+    }
+  },
+  "pendulum_training": {
+    "transitions": 800,
+    "outside_steps": 68,
+    "speed_clipped": 0
+  },
+  "scientific_units": 4,
+  "evidence": "exploratory; ranges and SD descriptive, no CI/p-values",
+  "reporting_runs": 0
+}

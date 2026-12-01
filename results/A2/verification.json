@@ -1,0 +1,19 @@
+{
+  "linear": {
+    "rows": 2520,
+    "unsupported_rows": 120,
+    "gain_sequences": 2400,
+    "preupdate_predictions": 2880,
+    "max_absolute_cost_discrepancy": 2.842170943040401e-14,
+    "max_absolute_model_discrepancy": 4.3624825973864745e-13,
+    "profile_exact_reproduction": true
+  },
+  "pendulum": {
+    "rollouts": 360,
+    "trajectory_steps": 10800,
+    "identification_transitions": 800,
+    "max_cost_reconstruction_error": 8.595346656647962e-13
+  },
+  "status": "PASS",
+  "independence": "separate mathematical implementation by the same collaborator; not external replication"
+}
